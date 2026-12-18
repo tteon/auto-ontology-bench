@@ -1,0 +1,12 @@
+.env
+.venv/
+traces/
+results/*
+!results/stage_a/
+!results/tables/
+!results/*.json
+raw/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.db

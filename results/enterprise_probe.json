@@ -1,0 +1,234 @@
+[
+ {
+  "area": "server",
+  "feature": "dbms.components",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "server",
+  "feature": "db.info",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "server",
+  "feature": "SHOW DATABASES (store format)",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "server",
+  "feature": "SHOW SERVERS",
+  "status": "blocked",
+  "code": "Neo.ClientError.Security.Forbidden",
+  "message": "Permission denied for SHOW SERVERS. Try executing SHOW USER PRIVILEGES to determine the missing or denied privileges. In case of missing privileges, they need to be granted (See GRANT). In case of den",
+  "runtime": null
+ },
+ {
+  "area": "runtime",
+  "feature": "slotted",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": "SLOTTED"
+ },
+ {
+  "area": "runtime",
+  "feature": "pipelined",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": "PIPELINED"
+ },
+ {
+  "area": "runtime",
+  "feature": "parallel",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": "PARALLEL"
+ },
+ {
+  "area": "runtime",
+  "feature": "Cypher 25",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "SHOW TRANSACTIONS (all columns)",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "dbms.listPools",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "dbms.listConnections",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "dbms.listActiveLocks",
+  "status": "blocked",
+  "code": "Neo.ClientError.General.InvalidArguments",
+  "message": "Negative ids are not supported (expected format: query-<id>)",
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "SHOW INDEXES readCount/lastRead",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "dbms.queryJmx",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "db.stats.retrieve",
+  "status": "blocked",
+  "code": "Neo.ClientError.Security.Forbidden",
+  "message": "Executing admin procedure 'db.stats.retrieve' permission has not been granted for user 'neo4j' with roles [PUBLIC, console_admin_pro_<instance>] restricted to READ.",
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "SHOW SETTINGS",
+  "status": "blocked",
+  "code": "Neo.ClientError.Statement.SyntaxError",
+  "message": "The `SHOW SETTINGS` clause is not available in this implementation of Cypher due to lack of support for show setting. (line 1, column 1 (offset: 0))\n\"SHOW SETTINGS YIELD name RETURN count(*) AS n\"\n ^",
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "dbms.listConfig",
+  "status": "blocked",
+  "code": "Neo.ClientError.Security.Forbidden",
+  "message": "Executing admin procedure 'dbms.listConfig' permission has not been granted for user 'neo4j' with roles [PUBLIC, console_admin_pro_<instance>] restricted to ACCESS.",
+  "runtime": null
+ },
+ {
+  "area": "monitoring",
+  "feature": "CDC db.cdc.current",
+  "status": "blocked",
+  "code": "Neo.DatabaseError.ChangeDataCapture.Disabled",
+  "message": "Change Data Capture is not currently enabled for this database [neo4j]",
+  "runtime": null
+ },
+ {
+  "area": "schema",
+  "feature": "property existence constraint",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "schema",
+  "feature": "property type constraint",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "schema",
+  "feature": "node key constraint",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "schema",
+  "feature": "relationship key constraint",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "security",
+  "feature": "SHOW CURRENT USER",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "security",
+  "feature": "SHOW USERS",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "security",
+  "feature": "SHOW ROLES",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "security",
+  "feature": "SHOW PRIVILEGES",
+  "status": "blocked",
+  "code": "Neo.ClientError.Security.Forbidden",
+  "message": "Permission has not been granted for SHOW PRIVILEGE. Try executing SHOW USER PRIVILEGES to determine the missing or denied privileges. In case of missing privileges, they need to be granted (See GRANT)",
+  "runtime": null
+ },
+ {
+  "area": "security",
+  "feature": "CREATE ROLE",
+  "status": "blocked",
+  "code": "Neo.ClientError.Security.Forbidden",
+  "message": "Permission has not been granted for CREATE ROLE. Try executing SHOW USER PRIVILEGES to determine the missing or denied privileges. In case of missing privileges, they need to be granted (See GRANT). I",
+  "runtime": null
+ },
+ {
+  "area": "library",
+  "feature": "APOC",
+  "status": "ok",
+  "code": null,
+  "message": null,
+  "runtime": null
+ },
+ {
+  "area": "library",
+  "feature": "GDS",
+  "status": "blocked",
+  "code": "Neo.DatabaseError.Statement.ExecutionFailed",
+  "message": "Aura Graph Analytics is versionless.",
+  "runtime": null
+ }
+]
